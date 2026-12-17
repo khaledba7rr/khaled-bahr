@@ -1,5 +1,10 @@
 import "./works.scss";
 
+import work1 from "../../assets/works/1.jpg";
+import work2 from "../../assets/works/2.jpg";
+import work3 from "../../assets/works/3.jpg";
+import work4 from "../../assets/works/4.jpg";
+
 interface ProjectItem {
   id: string;
   title: string;
@@ -14,28 +19,28 @@ const projects: ProjectItem[] = [
     title: "E-Commerce Storefront",
     category: "React, TypeScript, REST API",
     href: "#works",
-    image: "../../assets/works/1.jpg",
+    image: work1,
   },
   {
     id: "wellness-booking",
     title: "Wellness & Studio Portal",
     category: "Next.js, GraphQL, SCSS",
     href: "#works",
-    image: "../../assets/works/2.jpg",
+    image: work2,
   },
   {
     id: "booking-engine",
     title: "Booking & Inventory System",
     category: ".NET Core, SQL, Docker",
     href: "#works",
-    image: "../assets/works/3.jpg",
+    image: work3,
   },
   {
     id: "event-platform",
     title: "Conference & Event Hub",
     category: "Full-Stack, TypeScript",
     href: "#works",
-    image: "assets/works/4.jpg",
+    image: work4,
   },
 ];
 
