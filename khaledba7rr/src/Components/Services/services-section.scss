@@ -1,0 +1,105 @@
+@use "../../styles/variables" as *;
+
+$clients-box-bg: #f1f1f1;
+
+.services-section {
+  background-color: $bg-white;
+  padding: 90px 0 60px;
+
+  &__header {
+    max-width: 540px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 56px;
+
+    @media (min-width: 992px) {
+      margin-left: 8.333%;
+      margin-right: auto;
+    }
+  }
+
+  &__title {
+    font-size: clamp(2rem, 3.2vw, 2.75rem);
+    font-weight: 800;
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    color: $text-dark;
+    margin-bottom: 14px;
+  }
+
+  &__subtitle {
+    font-size: 0.98rem;
+    line-height: 1.65;
+    color: $text-muted;
+  }
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+
+  @media (max-width: 991px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.service-card {
+  min-height: 310px;
+  padding: 32px;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 28px -18px rgba(0, 0, 0, 0.25);
+  }
+
+  &__top {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 48px;
+  }
+
+  &__badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.72);
+    color: $text-dark;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+  }
+
+  &__body {
+    text-align: right;
+  }
+
+  &__title {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: $text-dark;
+    margin-bottom: 10px;
+  }
+
+  &__desc {
+    font-size: 0.92rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: rgba(24, 26, 32, 0.78);
+  }
+}

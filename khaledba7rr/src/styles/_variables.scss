@@ -1,0 +1,36 @@
+$bg-white: #ffffff;
+$text-dark: #181a20;
+$text-muted: #4b5563;
+$border-color: #181a20;
+
+$font-main:
+  "Heebo",
+  system-ui,
+  -apple-system,
+  sans-serif;
+
+// نفس التدرج اللوني الموجود في كلمة DEVELOPER
+$hero-gradient: linear-gradient(
+  90deg,
+  #8be855 0%,
+  #f5d04c 20%,
+  #f28538 40%,
+  #ed4a7c 60%,
+  #e619c8 78%,
+  #1a4bff 100%
+);
+
+@mixin gradient-text-hover {
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease;
+
+  &:hover,
+  &:focus-visible {
+    background: fixed $hero-gradient;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+}
