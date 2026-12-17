@@ -1,0 +1,131 @@
+@use "../../styles/variables" as *;
+
+$about-bg: #f4f4f4;
+$horizon-gradient: linear-gradient(
+  90deg,
+  #8b3dff 0%,
+  #e11d74 52%,
+  #ff7a2f 100%
+);
+
+.about-section {
+  position: relative;
+  background-color: $about-bg;
+  margin-top: 150px;
+  padding-top: 24px;
+  padding-bottom: 0;
+  overflow: visible;
+
+  &__wave {
+    position: absolute;
+    top: -148px;
+    left: 0;
+    width: 100%;
+    line-height: 0;
+    pointer-events: none;
+
+    svg {
+      display: block;
+      width: 100%;
+      height: 150px;
+    }
+  }
+
+  &__header {
+    max-width: 680px;
+    text-align: center;
+    padding-top: 32px;
+    margin-bottom: 56px;
+  }
+
+  &__title {
+    font-size: clamp(1.9rem, 3.2vw, 2.75rem);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: $text-dark;
+    margin-bottom: 24px;
+  }
+
+  &__gradient {
+    background: $horizon-gradient;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+
+  &__bio {
+    max-width: 540px;
+    margin: 0 auto;
+    font-size: 1.05rem;
+    font-weight: 300;
+    line-height: 1.7;
+    color: rgba(24, 26, 32, 0.65);
+  }
+
+  &__media-wrap {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+  }
+}
+
+.about-banner {
+  position: relative;
+  min-height: 72vh;
+  max-width: 100vw;
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: width 0.08s linear;
+
+  &__backdrop {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      180deg,
+      rgba(15, 23, 42, 0.18) 0%,
+      rgba(15, 23, 42, 0.42) 100%
+    );
+    pointer-events: none;
+  }
+
+  &__links {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px 44px;
+    padding: 24px;
+  }
+
+  &__link {
+    font-size: clamp(2rem, 4.5vw, 3.5rem);
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+    text-decoration: underline;
+    text-underline-offset: 8px;
+    text-decoration-thickness: 3px;
+    transition:
+      opacity 0.25s ease,
+      transform 0.25s ease;
+
+    &:hover {
+      opacity: 0.8;
+      transform: translateY(-2px);
+    }
+  }
+
+  @media (max-width: 768px) {
+    width: 100% !important;
+    min-height: 55vh;
+  }
+}

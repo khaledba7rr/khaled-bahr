@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import "./status-section.scss";
+import "./stats-section.scss";
 
 interface StatItem {
   id: string;
@@ -14,17 +14,17 @@ const statsData: StatItem[] = [
   {
     id: "experience",
     from: 1,
-    to: 15,
-    duration: 600,
+    to: 2,
+    duration: 1600,
     labelLine1: "+ Years Of",
     labelLine2: "Experience.",
   },
   {
     id: "completed",
-    from: 4,
-    to: 83,
+    from: 0,
+    to: 10,
     duration: 1500,
-    labelLine1: "% of Works",
+    labelLine1: "+ projects",
     labelLine2: "Completed.",
   },
   {
