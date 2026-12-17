@@ -1,3 +1,4 @@
+import AboutMe from "./Components/AboutMe/about-me";
 import FaqSection from "./Components/FAQSection/FAQSection";
 import Footer from "./Components/Footer/footer";
 import Header from "./Components/Header/header";
@@ -13,6 +14,7 @@ function App() {
       <Header />
       <Hero />
       <section id="content">
+        <AboutMe />
         <Works />
         <ServicesSection />
         <FaqSection />
