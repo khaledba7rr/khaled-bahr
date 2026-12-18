@@ -1,9 +1,9 @@
 import "./works.scss";
 
-import work1 from "../../assets/works/1.jpg";
-import work2 from "../../assets/works/2.jpg";
-import work3 from "../../assets/works/3.jpg";
-import work4 from "../../assets/works/4.jpg";
+import work1 from "../../assets/works/1.webp";
+import work3 from "../../assets/works/4.jpg";
+import work4 from "../../assets/works/2.jpg";
+import work2 from "../../assets/works/3.jpeg";
 
 interface ProjectItem {
   id: string;
@@ -17,29 +17,29 @@ const projects: ProjectItem[] = [
   {
     id: "storefront-platform",
     title: "E-Commerce Storefront",
-    category: "React, TypeScript, REST API",
-    href: "#works",
+    category: "React, TypeScript, GraphQL API , PHP",
+    href: "https://github.com/khaledba7rr/SC-TE",
     image: work1,
   },
   {
-    id: "wellness-booking",
-    title: "Wellness & Studio Portal",
-    category: "Next.js, GraphQL, SCSS",
-    href: "#works",
-    image: work2,
-  },
-  {
-    id: "booking-engine",
-    title: "Booking & Inventory System",
-    category: ".NET Core, SQL, Docker",
-    href: "#works",
+    id: "Restore",
+    title: "Online Store",
+    category: "Next.js, .NET, .NET Core, typescript",
+    href: "https://github.com/khaledba7rr/Restore",
     image: work3,
   },
   {
-    id: "event-platform",
-    title: "Conference & Event Hub",
+    id: "products-manager",
+    title: "Products Manager",
+    category: "Javascript, PHP, SCSS",
+    href: "https://github.com/khaledba7rr/Products-manager",
+    image: work2,
+  },
+  {
+    id: "unsplash",
+    title: "Unsplasah for uploading images",
     category: "Full-Stack, TypeScript",
-    href: "#works",
+    href: "https://github.com/khaledba7rr/myunsplash",
     image: work4,
   },
 ];
@@ -61,7 +61,12 @@ export function WorksSection() {
             </p>
           </div>
 
-          <a href="#contact" className="works-section__all-btn">
+          <a
+            href="https://github.com/khaledba7rr"
+            target="_blank"
+            rel="noreferrer"
+            className="works-section__all-btn"
+          >
             <span>View All Works</span>
             <span aria-hidden="true">→</span>
           </a>
@@ -69,7 +74,13 @@ export function WorksSection() {
 
         <div className="works-grid">
           {projects.map((project) => (
-            <a key={project.id} href={project.href} className="project-card">
+            <a
+              key={project.id}
+              href={project.href}
+              target="_blank"
+              rel="noreferrer"
+              className="project-card"
+            >
               <div className="project-card__media">
                 {project.image ? (
                   <img src={project.image} alt={project.title} />
