@@ -103,9 +103,10 @@ $line-focus: $text-dark;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.72rem;
+  font-size: 0.95rem;
   font-weight: 700;
   color: #ffffff;
+  text-decoration: none;
   transition:
     transform 0.2s ease,
     opacity 0.2s ease;
@@ -115,20 +116,22 @@ $line-focus: $text-dark;
     opacity: 0.92;
   }
 
+  svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+  }
+
   &--github {
-    background-color: #3b5998;
+    background-color: #181717;
   }
 
   &--linkedin {
-    background-color: #c13584;
-  }
-
-  &--x {
-    background-color: #e62117;
+    background-color: #0a66c2;
   }
 
   &--instagram {
-    background-color: #1da1f2;
+    background: linear-gradient(45deg, #f58529 0%, #dd2a7b 50%, #8134af 100%);
   }
 }
 

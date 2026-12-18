@@ -78,7 +78,7 @@ export function About() {
 
           <div className="about-banner__links">
             <a
-              href="https://github.com"
+              href="https://github.com/khaledba7rr"
               target="_blank"
               rel="noreferrer"
               className="about-banner__link"
@@ -87,7 +87,7 @@ export function About() {
             </a>
 
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/khaled-bahr/"
               target="_blank"
               rel="noreferrer"
               className="about-banner__link"

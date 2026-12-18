@@ -18,7 +18,7 @@ function Header() {
                 <a href="#works">WORKS</a>
               </li>
               <li>
-                <a href="#contact">CONTACT</a>
+                <a href="#footer">CONTACT</a>
               </li>
             </ul>
           </nav>

@@ -1,4 +1,9 @@
 import { useState, type FormEvent } from "react";
+import {
+  SlSocialLinkedin,
+  SlSocialInstagram,
+  SlSocialGithub,
+} from "react-icons/sl";
 import "./Footer.scss";
 
 interface FormState {
@@ -23,12 +28,10 @@ export function Footer() {
   const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
-    // حماية بسيطة ضد البوتات
     if (form.botcheck) return;
 
     if (!form.name.trim() || !form.email.trim()) return;
 
-    // هنا تقدر تربطه بـ Formspree / EmailJS / API الخاص بيك
     setSubmitted(true);
     setForm(initialForm);
   };
@@ -37,7 +40,6 @@ export function Footer() {
     <footer id="footer" className="site-footer">
       <div className="container">
         <div className="site-footer__grid">
-          {/* العمود الأيسر */}
           <div className="site-footer__info">
             <h3 className="site-footer__heading">
               Got a Project?
@@ -60,45 +62,35 @@ export function Footer() {
 
             <div className="site-footer__socials" aria-label="Social links">
               <a
-                href="https://github.com"
+                href="https://github.com/khaledba7rr"
                 target="_blank"
                 rel="noreferrer"
                 className="social-btn social-btn--github"
                 aria-label="GitHub"
               >
-                GH
+                <SlSocialGithub />
               </a>
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/khaled-bahr/"
                 target="_blank"
                 rel="noreferrer"
                 className="social-btn social-btn--linkedin"
                 aria-label="LinkedIn"
               >
-                IN
+                <SlSocialLinkedin />
               </a>
               <a
-                href="https://x.com"
-                target="_blank"
-                rel="noreferrer"
-                className="social-btn social-btn--x"
-                aria-label="X"
-              >
-                X
-              </a>
-              <a
-                href="https://instagram.com"
+                href="https://instagram.com/khaled_ba7r"
                 target="_blank"
                 rel="noreferrer"
                 className="social-btn social-btn--instagram"
                 aria-label="Instagram"
               >
-                IG
+                <SlSocialInstagram />
               </a>
             </div>
           </div>
 
-          {/* العمود الأيمن: فورم تقدير المشروع */}
           <div className="site-footer__form-col">
             <h3 className="site-footer__heading">Estimate your Project?</h3>
 
@@ -158,7 +150,6 @@ export function Footer() {
                   />
                 </div>
 
-                {/* حقل مخفي لتقليل سبام البوتات */}
                 <input
                   type="text"
                   name="botcheck"
