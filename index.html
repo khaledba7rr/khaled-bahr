@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+    <meta http-equiv="x-ua-compatible" content="IE=edge" />
+    <meta name="author" content="SemiColonWeb" />
+    <meta name="description" content="Khaled Bahr Portfolio" />
+
+    <!-- Font Imports -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Document Title -->
+    <title>Khaled Bahr</title>
+    <script type="module" crossorigin src="/khaled-bahr/assets/index-3OmuhrsC.js"></script>
+    <link rel="stylesheet" crossorigin href="/khaled-bahr/assets/index-DCnsqLCm.css">
+  </head>
+  <body class="stretched">
+    <div id="root"></div>
+    <!-- JavaScripts
+	============================================= -->
+    <script src="js/plugins.min.js"></script>
+    <script src="js/functions.bundle.js"></script>
+
+    <!-- Parallax Script
+	============================================= -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/skrollr/0.6.30/skrollr.min.js"></script>
+    <script>
+      !SEMICOLON.Mobile.any() && skrollr.init({ forceHeight: false });
+    </script>
+
+    <script>
+      // Owl Carousel Scripts
+      jQuery(window).on("load", function () {
+        jQuery("#oc-services").owlCarousel({
+          items: 1,
+          margin: 30,
+          nav: false,
+          dots: true,
+          smartSpeed: 400,
+          responsive: {
+            576: { stagePadding: 30, items: 1 },
+            768: { stagePadding: 30, items: 2 },
+            991: { stagePadding: 150, items: 3 },
+            1200: { stagePadding: 150, items: 3 },
+          },
+        });
+      });
+    </script>
+  </body>
+</html>
