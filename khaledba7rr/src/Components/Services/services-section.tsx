@@ -8,11 +8,6 @@ interface ServiceItem {
   badge: string;
 }
 
-interface ClientItem {
-  id: string;
-  name: string;
-}
-
 const services: ServiceItem[] = [
   {
     id: "frontend-ui",

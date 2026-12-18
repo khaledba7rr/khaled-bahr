@@ -1,6 +1,9 @@
 import "./header.scss";
+import { FaDownload } from "react-icons/fa6";
 
 function Header() {
+  const resumeUrl = `${import.meta.env.BASE_URL}Khaled_Bahr_Full-Stack_Developer_CV.pdf`;
+
   return (
     <header className="header">
       <div className="container header__inner">
@@ -23,8 +26,15 @@ function Header() {
             </ul>
           </nav>
 
-          <a href="mailto:khaledbahr213@gmail.com" className="header__btn">
-            Email Us
+          <a
+            href={resumeUrl}
+            download="Khaled_Bahr_Full-Stack_Developer_CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="header__btn resume-btn"
+          >
+            Resume
+            <FaDownload />
           </a>
         </div>
       </div>

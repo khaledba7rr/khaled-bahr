@@ -56,7 +56,7 @@ export function Hero() {
               </a>
 
               <a
-                href="#contact"
+                href="#footer"
                 className="button button-large button-light text-dark bg-transparent m-0"
               >
                 <span>↓</span> <u>Contact Me</u>
